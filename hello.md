@@ -3,3 +3,6 @@
 # i love web servers 
 ## i love pointers 
 - i love free 
+
+#this is a cool pic#
+![cool thing](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Peanut-Butter-Jelly-Sandwich.jpg/1920px-Peanut-Butter-Jelly-Sandwich.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
